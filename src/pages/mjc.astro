@@ -258,7 +258,26 @@ const jsonLd = {
             <figcaption>Extrait : « Aimer, c'est facile ? »</figcaption>
           </figure>
         </div>
-        <p class="mjc-photo-note">Le teaser du spectacle, tourné en novembre 2026, sera publié ici début décembre.</p>
+        <p class="mjc-photo-note">Le teaser du spectacle, tourné le 17 novembre 2026, sera publié ici en décembre.</p>
+
+        <h3 class="mjc-video-title">Premières images du tournage</h3>
+        <div class="mjc-stage-photos mjc-landscape">
+          <figure>
+            <img src="/images/mjc/filage-20261117/mjc-filage-34m45s.jpg" width="1600" height="900" alt="Steeve Gernez assis à la table, le pain et la bougie devant lui" loading="lazy" decoding="async" />
+            <figcaption>Une table, un pain, une bougie.</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/mjc/filage-20261117/mjc-filage-60m45s.jpg" width="1600" height="900" alt="Steeve Gernez, la main tendue vers le public" loading="lazy" decoding="async" />
+            <figcaption>Une parole tendue vers la salle.</figcaption>
+          </figure>
+        </div>
+        <p class="mjc-photo-note">Tournage du 17 novembre 2026, avec Jacques Montembault, Marc Chevalier et Benoît Lebrun.</p>
+
+        <h3 class="mjc-video-title" id="presse">Ils en parlent</h3>
+        <blockquote class="mjc-press">
+          <p>« Je crois que c'est le début d'une belle aventure. »</p>
+          <footer>Steeve Gernez, dans <cite>La Croix du Nord</cite>, article d'Anne-Sophie Hourdeaux, novembre 2026. <a href="/blog/2026-11-monsieur-jesus-christ-premier-article" class="mjc-link">Lire notre actualité →</a></footer>
+        </blockquote>
 
       </div>
     </section>
@@ -298,7 +317,8 @@ const jsonLd = {
             </li>
           ))}
         </ul>
-        <p class="mjc-pending-date"><strong>Chambéry, le 9 décembre :</strong> représentation ouverte aux familles, à partir de 13 ans. Participation libre, inscription obligatoire.</p>
+        <p class="mjc-pending-date"><strong>Chambéry, le 9 décembre :</strong> représentation ouverte aux familles, à partir de 13 ans. Participation libre, inscription obligatoire (modalités bientôt en ligne).</p>
+        <p class="mjc-pending-date"><strong>Viry-Châtillon, le 18 décembre à 19 h :</strong> soirée proposée par le catéchuménat du diocèse d'Évry, ouverte à tous. Ouverture des portes à 18 h. <a href="https://monsieurjesuschrist2026-viry.venio.fr/fr" target="_blank" rel="noopener noreferrer">Inscription obligatoire (à partir de 5 €)</a>.</p>
         <p class="mjc-pending-date"><strong>Également en préparation : Chevry, en mars 2027.</strong> Cette date reste à confirmer.</p>
         <p class="mjc-dates-note">Les lieux, horaires et modalités d'accueil seront précisés à mesure de leur confirmation.</p>
         <a href="/tournee" class="mjc-link">Voir le calendrier des spectacles</a>
@@ -342,8 +362,8 @@ const jsonLd = {
         </div>
         <div class="mjc-prose">
           <p>Parce qu'elle croit à ce spectacle, Allumeurs d'étoiles a avancé une partie des frais de création : répétitions, déplacements, mise en scène, décor et communication.</p>
-          <p><strong>Objectif atteint : merci !</strong> En un mois, plus de trente personnes ont dépassé l'objectif de 5 000 € fixé pour couvrir les frais de création. De 20 € à bien plus, chaque don a compté.</p>
-          <p>La collecte continue jusqu'au <strong>20 décembre 2026</strong>, avec une deuxième étape à <strong>7 000 €</strong> : le tournage du teaser, en novembre, puis une première partie de matériel plus léger et plus rapide à installer, pour jouer partout où on nous attend. Ce matériel restera à l'association.</p>
+          <p><strong>Objectif atteint : merci !</strong> L'objectif de 5 000 € fixé pour couvrir les frais de création a été dépassé en un mois. Aujourd'hui, près de cinquante personnes ont soutenu la création. De 5 € à bien plus, chaque don a compté.</p>
+          <p>La collecte continue jusqu'au <strong>20 décembre 2026</strong>. La deuxième étape, <strong>7 000 €</strong>, est presque atteinte : le tournage du teaser, le 17 novembre, puis une première partie de matériel plus léger et plus rapide à installer, pour jouer partout où on nous attend. Ce matériel restera à l'association.</p>
           <a href={fundraiserUrl} class="mjc-btn mjc-btn-primary" target="_blank" rel="noopener noreferrer">Je soutiens sur HelloAsso<span class="sr-only"> (nouvel onglet)</span></a>
           <p class="mjc-support-note">Don libre à partir de 1 €. Les dons sont reçus par Allumeurs d'étoiles. Retrouvez l'avancement actualisé et le détail du projet sur HelloAsso.</p>
         </div>
@@ -1071,6 +1091,10 @@ const jsonLd = {
   .mjc-practical a { color: var(--mjc-terracotta); text-decoration: underline; text-underline-offset: 3px; }
   .mjc-stage-photos figcaption { margin-top: .8rem; font-size: 1rem; color: var(--mjc-ink-soft); }
   .mjc-photo-note { margin: 1rem 0 2.4rem; font-size: .8rem; color: var(--mjc-ink-soft); }
+  .mjc-press { margin: 0 0 2.4rem; padding: 1.4rem 1.5rem; border-left: 3px solid var(--mjc-terracotta); background: rgba(0,0,0,.03); }
+  .mjc-press p { margin: 0 0 .8rem; font-size: 1.3rem; font-style: italic; line-height: 1.5; }
+  .mjc-press footer { font-size: .9rem; color: var(--mjc-ink-soft); }
+  .mjc-pending-date a { color: var(--mjc-terracotta); text-decoration: underline; text-underline-offset: 3px; }
   .mjc-history { border-top: 1px solid var(--mjc-line); padding-top: 1.4rem; }
   .mjc-history summary { cursor: pointer; font-weight: 600; line-height: 1.5; }
   .mjc-history .mjc-actus { margin-top: 1.4rem; }
@@ -1095,6 +1119,7 @@ const jsonLd = {
   @media (min-width: 700px) {
     .mjc-stage-photos { grid-template-columns: 1fr 1fr; }
     .mjc-stage-photos img { height: 36rem; object-fit: contain; }
+    .mjc-landscape img { height: auto; }
   }
 
   @media (min-width: 900px) {
