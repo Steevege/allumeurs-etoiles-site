@@ -28,7 +28,7 @@ Le teaser est en cours de montage. Il sera publié sur [la page du spectacle](/m
 - **5 décembre**, Montceau-les-Mines.
 - **8 décembre**, Chambéry : représentation scolaire.
 - **9 décembre**, Chambéry, lycée Saint-Ambroise, à 18 h : représentation ouverte aux familles, participation libre.
-- **18 décembre**, Viry-Châtillon, à 19 h : soirée proposée par le catéchuménat du diocèse d'Évry, ouverte à tous, salle sous l'église du Saint-Esprit, 53 boulevard Guynemer. [Inscription obligatoire](https://monsieurjesuschrist2026-viry.venio.fr/fr).
+- **18 décembre**, Viry-Châtillon, à 19 h : soirée proposée par le catéchuménat du diocèse d'Évry, ouverte à tous, salle sous l'église du Saint-Esprit, 53 boulevard Guynemer. Vous pouvez venir sans réserver, ou [vous inscrire en ligne](https://monsieurjesuschrist2026-viry.venio.fr/fr).
 
 ## La collecte
 
