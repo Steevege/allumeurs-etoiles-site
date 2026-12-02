@@ -243,6 +243,14 @@ const jsonLd = {
         </div>
         <p class="mjc-photo-note">Clermont-Ferrand, octobre 2026.</p>
 
+        <h3 class="mjc-video-title" id="teaser">Le teaser</h3>
+        <figure class="mjc-teaser">
+          <video controls preload="none" playsinline poster="/videos/mjc/mjc-teaser-poster.jpg" width="1280" height="720">
+            <source src="/videos/mjc/mjc-teaser.mp4" type="video/mp4" />
+          </video>
+          <figcaption>Le teaser du spectacle (2 min 35). Réalisation : Marc Chevalier. Tourné le 17 novembre 2026, avec l'aide de la Compagnie La Chaise Rouge.</figcaption>
+        </figure>
+
         <h3 class="mjc-video-title" id="voir-le-spectacle">Voir le spectacle</h3>
         <div class="mjc-stage-photos mjc-videos">
           <figure>
@@ -258,7 +266,6 @@ const jsonLd = {
             <figcaption>Extrait : « Aimer, c'est facile ? »</figcaption>
           </figure>
         </div>
-        <p class="mjc-photo-note">Le teaser du spectacle, tourné le 17 novembre 2026, sera publié ici en décembre.</p>
 
         <h3 class="mjc-video-title">Premières images du tournage</h3>
         <div class="mjc-stage-photos mjc-landscape">
@@ -1084,6 +1091,9 @@ const jsonLd = {
   .mjc-stage-photos img { display: block; width: 100%; height: auto; background: #080808; }
   .mjc-videos video { display: block; width: 100%; height: auto; max-height: 36rem; background: #080808; object-fit: contain; }
   .mjc-video-title { margin: 3rem 0 1.2rem; font-size: 1.35rem; }
+  .mjc-teaser { margin: 0; }
+  .mjc-teaser video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #080808; }
+  .mjc-teaser figcaption { margin-top: .6rem; font-size: .9rem; opacity: .75; }
   .mjc-practical { margin: 1.6rem 0 1.8rem; padding: 1.4rem 1.5rem; border-left: 3px solid var(--mjc-terracotta); background: rgba(0,0,0,.03); }
   .mjc-practical h3 { margin: 0 0 .8rem; font-size: 1.15rem; }
   .mjc-practical ul { margin: 0 0 1rem; padding-left: 1.1rem; }
